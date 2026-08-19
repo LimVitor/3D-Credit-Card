@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cartão de Crédito</title>
+  </head>
+  <body>
+    <section>
+      <div class="formGroup">
+        <label for="cc-number">Número do Cartão de Crédito</label>
+        <input
+          type="tel"
+          name="cartao"
+          id="cc-number"
+          inputmode="numeric"
+          autocomplete="cc-number"
+          pattern="[0-9\s]{13,19}"
+          maxlength="19"
+          placeholder="XXXX XXXX XXXX XXXX"
+          required
+        />
+      </div>
+    </section>
+
+    <section>
+      <div class="formGroup">
+        <label for="cc-exp">Data de Validade</label>
+        <input
+          type="tel"
+          name="validade"
+          id="cc-exp"
+          inputmode="numeric"
+          autocomplete="cc-exp"
+          pattern="(0[1-9]|1[0-2])\/[0-9]{2}"
+          maxlength="5"
+          placeholder="MM/AA"
+          required
+        />
+      </div>
+    </section>
+
+    <section>
+      <div class="formGroup">
+        <label for="cc-csc">Código de Segurança (CVV)</label>
+        <input
+          type="tel"
+          name="validade"
+          id="cc-csc"
+          inputmode="numeric"
+          autocomplete="cc-csc"
+          pattern="([0-9]{3,4}"
+          maxlength="4"
+          placeholder="XXX"
+          required
+        />
+      </div>
+    </section>
+
+    <article>
+      <div class="card">
+        <div class="bancoNome">Soft Club</div>
+        <div><i class="bx bxl-mastercard"></i></div>
+        <div class="chip"></div>
+        <div><i class="bx bx-card"></i></div>
+        <div class="number">5412 7832 9012 4589</div>
+        <div class="bottom">
+          <ruby>
+            Vitor da Silva lima <rp></rp><rt>Dono do Cartão</rt><rp></rp>
+          </ruby>
+           <ruby>
+            00/00 <rp></rp><rt>Validade</rt><rp></rp>
+          </ruby>
+        </div>
+      </div>
+    </article>
+
+    <script src="./JS/script.js"></script>
+  </body>
+</html>
