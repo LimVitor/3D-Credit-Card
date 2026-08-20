@@ -11,7 +11,10 @@
     <title>Cartão de Crédito</title>
   </head>
   <body>
+    <main>
+
     <section>
+      <form method="get">
       <div class="formGroup">
         <label for="cc-number">Número do Cartão de Crédito</label>
         <input
@@ -26,9 +29,6 @@
           required
         />
       </div>
-    </section>
-
-    <section>
       <div class="formGroup">
         <label for="cc-exp">Data de Validade</label>
         <input
@@ -43,10 +43,7 @@
           required
         />
       </div>
-    </section>
-
-    <section>
-      <div class="formGroup">
+       <div class="formGroup">
         <label for="cc-csc">Código de Segurança (CVV)</label>
         <input
           type="tel"
@@ -60,6 +57,8 @@
           required
         />
       </div>
+      <button type="submit">Enviar</button>
+      </form>
     </section>
 
     <article>
@@ -82,4 +81,5 @@
 
     <script src="./JS/script.js"></script>
   </body>
+  </main>
 </html>
