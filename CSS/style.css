@@ -1,6 +1,6 @@
 * {
   margin: 0;
-  font-family: Nippo;
+  font-family: Nippo, Arial;
 }
 
 body {
@@ -9,13 +9,47 @@ body {
   height: 100vh;
   width: 100vw;
   perspective: 1000px;
+  overflow: hidden;
 }
 
 main {
-  display: block;
-  align-content: space-between;
-  align-items: center;
   margin: 100px;
+  height: 100vh;
+  width: 100vw;
+}
+
+.formulario {
+  margin-bottom: 80px;
+  font-size: 1.15rem;
+}
+
+label {
+  display: block;
+}
+
+input {
+  width: 252px;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+input::placeholder {
+  font-weight: 100;
+}
+
+.formGroup {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+button{
+  background-color: #7f7f7f;
+  border-radius: 6px;
+  color: white;
+}
+
+span{
+  color: #bf2541;
 }
 
 .card {
@@ -30,13 +64,16 @@ main {
     linear-gradient(135deg, rgba(127, 127, 127, 1), rgba(249, 252, 254, 0.75))
       border-box;
   backdrop-filter: blur(40px);
-  box-shadow: rgba(50, 50, 93, 0.25) 0px 22px 60px -24px inset, rgba(0, 0, 0, 0.3) 0px 22px 36px -22px inset;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 22px 60px -24px inset,
+    rgba(0, 0, 0, 0.3) 0px 22px 36px -22px inset;
   transform: rotateX(8deg) rotateY(-12deg);
   transition: 1.5s linear;
-  
 }
 
 .card:hover {
   transform: rotateX(-8deg) rotateY(12deg) translateY(-10px);
-  box-shadow: rgba(50, 50, 93, 0.25) 0px 77px 60px -11px inset, rgba(0, 0, 0, 0.3) 0px 1px 77px -11px inset;
+  box-shadow:
+    rgba(50, 50, 93, 0.25) 0px 77px 60px -11px inset,
+    rgba(0, 0, 0, 0.3) 0px 1px 77px -11px inset;
 }
