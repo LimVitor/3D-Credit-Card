@@ -10,6 +10,20 @@ body {
   width: 100vw;
   perspective: 1000px;
   overflow: hidden;
+  background-size: 200% 200%;
+  animation: bgScroll 45s ease infinite;
+}
+
+@keyframes bgScroll {
+  0% {
+    background-position: 0% 15%;
+  }
+  50% {
+    background-position: 100% 86%;
+  }
+  100% {
+    background-position: 0% 15%;
+  }
 }
 
 main {
@@ -49,7 +63,7 @@ button {
   font-size: 1rem;
 }
 
-span {
+.cvv {
   color: #bf2541;
 }
 
@@ -112,7 +126,7 @@ span {
 
 .bottom rt {
   text-align: left;
-  letter-spacing: .25px;
+  letter-spacing: 0.25px;
 }
 
 .cvv {
