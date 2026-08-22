@@ -42,17 +42,19 @@ input::placeholder {
   margin-bottom: 15px;
 }
 
-button{
+button {
   background-color: #7f7f7f;
   border-radius: 6px;
   color: white;
+  font-size: 1rem;
 }
 
-span{
+span {
   color: #bf2541;
 }
 
 .card {
+  position: relative;
   width: 380px;
   height: 220px;
   padding: 20px;
@@ -76,4 +78,45 @@ span{
   box-shadow:
     rgba(50, 50, 93, 0.25) 0px 77px 60px -11px inset,
     rgba(0, 0, 0, 0.3) 0px 1px 77px -11px inset;
+}
+
+.bancoNome {
+  font-size: 2rem;
+}
+
+.bancoNome p {
+  font-family: Array, Arial;
+  letter-spacing: 0.1em;
+}
+.cardHeader {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.cardHeader i {
+  font-size: 2.75rem;
+}
+
+.chip {
+  margin-top: 20px;
+  margin-bottom: 40px;
+  transform-origin: rotate(90deg);
+}
+
+.bottom {
+  display: flex;
+  margin-top: 20px;
+  gap: 50px;
+}
+
+.bottom rt {
+  text-align: left;
+  letter-spacing: .25px;
+}
+
+.cvv {
+  display: inline-block;
+  filter: blur(1.75px);
+  transform: scaleX(-1);
 }
